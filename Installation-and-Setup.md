@@ -3,11 +3,11 @@
 **Step 1:**
   **Git Clone the Repository** 
   
-    git clone https://github.com/adipai/PopcornPicks.git
+    git clone https://github.com/tanmaypardeshi/PopcornPicks.git
     
   (OR) Download the .zip file on your local machine from the following link
   
-    https://github.com/adipai/PopcornPicks
+    https://github.com/tanmaypardeshi/PopcornPicks
 
 **Step 2:**
    **Install the required packages by running the following command in the terminal** 
